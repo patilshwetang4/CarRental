@@ -1,0 +1,337 @@
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  width: 100%;
+  height: 550px;
+  overflow: hidden;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* === Car Image === */
+.carImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* === Price Tag === */
+.priceTag {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  background: rgba(0, 0, 0, 0.8);
+  color: #fff;
+  padding: 20px 30px;
+  font-size: 2.5rem;
+  font-weight: bold;
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+  border-radius: 10px 0 0 0;
+}
+
+.priceTag span {
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+/* === Car Details Section === */
+.container1 {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 2rem;
+  gap: 2rem;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.carDetails {
+  flex: 1 1 60%;
+}
+
+.carTitle {
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.reviews {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #555;
+  margin-bottom: 1.5rem;
+}
+
+.stars {
+  color: #3d3dff;
+  font-size: 1.1rem;
+}
+
+.reviewCount {
+  font-weight: bold;
+  font-size: 0.95rem;
+}
+
+.specs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  padding: 1rem 0;
+  border-top: 1px solid #ddd;
+  border-bottom: 1px solid #ddd;
+  margin-bottom: 2rem;
+}
+
+.spec {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1rem;
+}
+
+.section {
+  margin-bottom: 2rem;
+}
+
+.section h2 {
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+}
+
+/* === Booking Box (Right Side) === */
+.bookingBox {
+  flex: 1 1 35%;
+  padding: 1.5rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background: #f9f9f9;
+  height: fit-content;
+  align-self: flex-start;
+}
+
+.priceBox {
+  display: flex;
+  align-items: baseline;
+  gap: 0.3rem;
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.currency {
+  font-size: 1.5rem;
+  color: #333;
+}
+
+.perDay {
+  font-size: 1rem;
+  font-weight: normal;
+  color: #555;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.form input,
+.form select {
+  padding: 0.8rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.submitBtn {
+  padding: 0.9rem;
+  font-size: 1rem;
+  background-color: #04DBC0;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background 0.3s ease;
+}
+
+.submitBtn:hover {
+  background: #7F54B3;
+}
+
+/* === Recently Viewed Section === */
+.viewed {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #555;
+  font-size: 0.95rem;
+  margin-top: 1rem;
+}
+
+.clockIcon {
+  color: #ff9800;
+  font-size: 40px;
+}
+
+/* === Features Section === */
+.container2 {
+  padding: 1.5rem 0;
+}
+
+.section2 {
+  margin: 1.5rem 0;
+}
+
+.section2 h4 {
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.featuresList {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  gap: 12px;
+}
+
+.featuresList li {
+  display: flex;
+  align-items: center;
+  font-size: 1rem;
+  color: #333;
+}
+
+.iconCheck {
+  color: #4caf50;
+  margin-right: 10px;
+}
+
+.iconCross {
+  color: #f44336;
+  margin-right: 10px;
+}
+
+/* === Similar Cars Section === */
+.similarCarsContainer {
+  padding: 2rem;
+  background-color: #fff;
+}
+
+.title {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.cardWrapper {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.carCard {
+  background: #fff;
+  border-radius: 12px;
+  margin-bottom: 60px;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease;
+}
+
+.carCard:hover {
+  transform: translateY(-5px);
+}
+
+
+.cardContent {
+  padding: 1rem;
+}
+
+.carTitlePrice {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: bold;
+}
+
+.price {
+  font-size: 1.5rem;
+}
+
+.perDay {
+  font-size: 0.75rem;
+  color: #666;
+  display: block;
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  margin: 0.5rem 0;
+}
+
+.filled {
+  color: #4b47ff;
+}
+
+.empty {
+  color: #ccc;
+}
+
+.reviews {
+  margin-left: 0.5rem;
+  font-weight: 600;
+  color: #444;
+  font-size: 0.9rem;
+}
+
+.features {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+}
+
+.features div {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+/* === Header (Black Background) === */
+.header {
+  background-color: #000;
+  color: #fff;
+  padding: 1rem;
+}
+
+/* === Responsive === */
+@media (max-width: 768px) {
+  .container1 {
+    flex-direction: column;
+  }
+
+  .carDetails,
+  .bookingBox {
+    flex: 1 1 100%;
+  }
+
+  .specs {
+    gap: 1rem;
+  }
+
+  .priceBox {
+    justify-content: center;
+  }
+
+  .carImage {
+    height: 160px;
+  }
+}

@@ -1,0 +1,32 @@
+.dashboardContainer {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f1f5f9;
+}
+
+.sidebarWrapper {
+  width: 280px;
+  background: linear-gradient(180deg, #1e293b 0%, #0f172a 100%);
+  padding: 2rem 1.5rem;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow-y: auto;
+  color: white;
+  box-shadow: 4px 0 15px rgba(0, 0, 0, 0.1);
+}
+
+.mainContent {
+  flex: 1;
+  padding: 2rem;
+  background-color: #f8fafc;
+}
+
+.sidebarWrapper::-webkit-scrollbar {
+  width: 6px;
+}
+
+.sidebarWrapper::-webkit-scrollbar-thumb {
+  background-color: #334155;
+  border-radius: 3px;
+}

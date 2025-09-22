@@ -1,0 +1,24 @@
+.container {
+  padding: 2rem;
+}
+
+.orderCard {
+  margin-bottom: 2rem;
+  border: 1px solid #ddd;
+  padding: 1.5rem;
+  border-radius: 8px;
+  background: #f9f9f9;
+}
+
+.orderCard p {
+  margin: 0.5rem 0;
+}
+
+.orderCard ul {
+  margin: 1rem 0 0 0;
+  padding-left: 1.5rem;
+}
+
+.orderCard li {
+  margin-bottom: 0.5rem;
+}

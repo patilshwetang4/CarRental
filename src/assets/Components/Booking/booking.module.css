@@ -1,0 +1,424 @@
+/* Booking.module.css */
+.pageContainer {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  color: #2d3748;
+  animation: fadeIn 0.6s ease-out;
+}
+
+/* Hero Section */
+.heroSection {
+  position: relative;
+  height: 500px;
+  background-size: cover;
+  background-position: center;
+  margin-bottom: 3rem;
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.viewOptions {
+  position: absolute;
+  top: 2rem;
+  right: 2rem;
+  display: flex;
+  gap: 1rem;
+}
+
+.viewButton {
+  background: rgba(0, 0, 0, 0.7);
+  color: white;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 50px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(5px);
+}
+
+.viewButton:hover {
+  background: rgba(0, 0, 0, 0.9);
+  transform: translateY(-2px);
+}
+
+.priceTag {
+  background: rgba(0, 0, 0, 0.85);
+  color: white;
+  padding: 1.2rem 2rem;
+  border-radius: 12px;
+  margin: 2rem;
+  display: flex;
+  align-items: baseline;
+  backdrop-filter: blur(5px);
+}
+
+.price {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-right: 0.5rem;
+}
+
+.perDay {
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+/* Main Content Layout */
+.mainContainer {
+  display: flex;
+  gap: 3rem;
+  margin-bottom: 5rem;
+}
+
+.leftContent {
+  margin-top: 90px;
+  flex: 2;
+}
+
+.bookingForm {
+  flex: 1;
+  background: white;
+  padding: 2.5rem;
+  border-radius: 16px;
+  height: fit-content;
+  position: sticky;
+  top: 2rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+/* Car Info */
+.carTitle {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+  color: #1a202c;
+  line-height: 1.2;
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.filledStar {
+  color: #f6ad55;
+  font-size: 1.2rem;
+}
+
+.emptyStar {
+  color: #e2e8f0;
+  font-size: 1.2rem;
+}
+
+.reviewCount {
+  font-size: 0.95rem;
+  color: #718096;
+}
+
+/* Specs Grid */
+.specsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  margin: 2.5rem 0;
+  padding: 1.5rem 0;
+  border-top: 1px solid #edf2f7;
+  border-bottom: 1px solid #edf2f7;
+}
+
+.specItem {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 1rem;
+  color: #4a5568;
+}
+
+.specItem svg {
+  color: #4a6cf7;
+  font-size: 1.2rem;
+}
+
+/* Features */
+.featuresSection {
+  margin-bottom: 3rem;
+}
+
+.sectionTitle {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  color: #1a202c;
+  position: relative;
+  padding-bottom: 0.5rem;
+}
+
+.sectionTitle::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 50px;
+  height: 3px;
+  background: #4a6cf7;
+  border-radius: 3px;
+}
+
+.featuresGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.featureItem {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  font-size: 0.95rem;
+  padding: 0.5rem 0;
+}
+
+.featureItem svg {
+  font-size: 1rem;
+}
+
+.checkIcon {
+  color: #48bb78;
+}
+
+.timesIcon {
+  color: #f56565;
+}
+
+/* Booking Form */
+.formGroup {
+  margin-bottom: 1.5rem;
+}
+
+.formGroup label {
+  display: block;
+  margin-bottom: 0.8rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #4a5568;
+}
+
+.formGroup input,
+.formGroup select {
+  width: 100%;
+  padding: 1rem;
+  border: 2px solid #e2e8f0;
+  border-radius: 10px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  background-color: #f8fafc;
+  color:  black;
+}
+
+.formGroup input:focus,
+.formGroup select:focus {
+  outline: none;
+  border-color: #4a6cf7;
+  box-shadow: 0 0 0 3px rgba(74, 108, 247, 0.2);
+  background-color: white;
+}
+
+/* Date Input Styling */
+input[type="date"] {
+  appearance: none;
+  /* background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3crect x='3' y='4' width='18' height='18' rx='2' ry='2'%3e%3c/rect%3e%3cline x1='16' y1='2' x2='16' y2='6'%3e%3c/line%3e%3cline x1='8' y1='2' x2='8' y2='6'%3e%3c/line%3e%3cline x1='3' y1='10' x2='21' y2='10'%3e%3c/line%3e%3c/svg%3e");
+  background-repeat: no-repeat;
+  background-position: right 1rem center;
+  background-size: 1.2em; */
+  /* padding-right: 2.5rem; */
+}
+
+/* Disable past dates */
+input[type="date"]::-webkit-calendar-picker-indicator {
+  opacity: 1;
+}
+
+input[type="date"]:in-range::-webkit-calendar-picker-indicator {
+  opacity: 1;
+}
+
+.dateTimeGroup {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.dateTimeGroup .formGroup {
+  flex: 1;
+}
+
+/* Buttons */
+.buttonGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.primaryButton {
+  background: linear-gradient(135deg, #4a6cf7, #3a5ce4);
+  color: white;
+  border: none;
+  padding: 1.2rem;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(74, 108, 247, 0.3);
+}
+
+.primaryButton:hover {
+  background: linear-gradient(135deg, #3a5ce4, #4a6cf7);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(74, 108, 247, 0.3);
+}
+
+.primaryButton:active {
+  transform: translateY(0);
+}
+
+.secondaryButton {
+  background: white;
+  color: #4a6cf7;
+  border: 2px solid #4a6cf7;
+  padding: 1.2rem;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.secondaryButton:hover {
+  background: #f8fafc;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* View Counter */
+.viewCounter {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-top: 2rem;
+  font-size: 0.95rem;
+  color: #718096;
+  padding-top: 1.5rem;
+  border-top: 1px solid #edf2f7;
+}
+
+.clockIcon {
+  color: #718096;
+}
+
+/* Content Sections */
+.section {
+  margin-bottom: 3rem;
+}
+
+.section h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #1a202c;
+  position: relative;
+  padding-bottom: 0.5rem;
+}
+
+.section h2::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 50px;
+  height: 3px;
+  background: #4a6cf7;
+  border-radius: 3px;
+}
+
+.section p {
+  color: #4a5568;
+  line-height: 1.7;
+  font-size: 1rem;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .mainContainer {
+    flex-direction: column;
+  }
+  
+  .bookingForm {
+    position: static;
+    margin-top: 2rem;
+  }
+  
+  .heroSection {
+    height: 400px;
+  }
+}
+
+@media (max-width: 768px) {
+  .pageContainer {
+    padding: 0 1.5rem;
+  }
+  
+  .specsGrid,
+  .featuresGrid {
+    grid-template-columns: 1fr;
+  }
+  
+  .heroSection {
+    height: 350px;
+  }
+  
+  .carTitle {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .dateTimeGroup {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .heroSection {
+    height: 300px;
+  }
+  
+  .priceTag {
+    margin: 1rem;
+    padding: 1rem 1.5rem;
+  }
+  
+  .price {
+    font-size: 2rem;
+  }
+}

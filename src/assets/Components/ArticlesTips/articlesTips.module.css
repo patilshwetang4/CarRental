@@ -1,0 +1,171 @@
+.wrapper {
+  text-align: center;
+  padding: 80px 20px;
+  background: #fff;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  font-family: 'Poppins', sans-serif;
+  color: #222;
+  position: relative;
+  display: inline-block;
+}
+
+.title::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 3px;
+  background: #04dbc0;
+}
+
+.subtitle {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 60px;
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.6;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 40px;
+  justify-content: center;
+  padding: 0 20px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+}
+
+.image {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.card:hover .image {
+  transform: scale(1.05);
+}
+
+.content {
+  padding: 25px;
+  text-align: left;
+  position: relative;
+  background: white;
+}
+
+.date {
+  font-size: 14px;
+  color: #04dbc0;
+  display: block;
+  margin-bottom: 12px;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+}
+
+.heading {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  line-height: 1.4;
+  color: #222;
+  transition: color 0.3s ease;
+}
+
+.card:hover {
+  color: #04dbc0;
+}
+
+.excerpt {
+  font-size: 15px;
+  color: #666;
+  margin-bottom: 20px;
+  line-height: 1.7;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+.readMore {
+  font-size: 15px;
+  color: #04dbc0;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.readMore:hover {
+  color: #222;
+  gap: 10px;
+}
+
+.readMore::after {
+  content: '→';
+  transition: transform 0.3s ease;
+}
+
+.readMore:hover::after {
+  transform: translateX(5px);
+}
+
+@media (max-width: 768px) {
+  .wrapper {
+    padding: 60px 20px;
+  }
+  
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 0;
+  }
+  
+  .title {
+    font-size: 28px;
+  }
+  
+  .subtitle {
+    font-size: 16px;
+    margin-bottom: 40px;
+  }
+  
+  .card {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .title {
+    font-size: 24px;
+  }
+  
+  .heading {
+    font-size: 18px;
+  }
+  
+  .excerpt {
+    font-size: 14px;
+  }
+}

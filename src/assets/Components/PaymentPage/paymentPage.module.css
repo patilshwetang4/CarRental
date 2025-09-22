@@ -1,0 +1,32 @@
+.paymentContainer {
+  max-width: 600px;
+  margin: 60px auto;
+  padding: 30px;
+  background: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.details p {
+  margin: 8px 0;
+}
+
+.paymentForm {
+  margin-top: 20px;
+}
+
+.paymentForm select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+.payButton {
+  margin-top: 20px;
+  padding: 12px 24px;
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}

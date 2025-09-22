@@ -1,0 +1,274 @@
+.topBar {
+  background: #000;
+  color: #fff;
+  font-size: 0.85rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 40px;
+  width: 100%;
+  font-family: 'Lato', sans-serif;
+  z-index: 998;
+  position: fixed;
+  top: 0;
+  left: 0;
+  padding: 0 2rem;
+  transition: transform 0.3s ease;
+}
+
+.leftInfo span {
+  color: white;
+  margin-right: 2rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.socialIcons > * {
+  margin-left: 1rem;
+  cursor: pointer;
+  transition: color 0.3s ease;
+  font-size: 16px;
+}
+
+.socialIcons > *:hover {
+  color: #5200d65a;
+}
+
+.navbar {
+  position: fixed;
+  top: 40px;
+  left: 0;
+  width: 100%;
+  z-index: 999;
+  background: rgba(34, 34, 34, 0.42);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  font-family: 'Lato', sans-serif;
+  transition: background-color 0.3s ease, top 0.3s ease;
+}
+
+/* Background turns black and moves up on scroll */
+.navbarScrolled {
+  background-color: black;
+  top: 0;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+}
+
+.g {
+  color: white;
+  font-weight: 300;
+}
+
+.brand {
+  color: white;
+  font-weight: 700;
+  margin-left: 0.2rem;
+}
+
+.navLinks {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+.navLinks a {
+  text-decoration: none !important;
+  color: inherit;
+}
+
+.navLinks li {
+  cursor: pointer;
+  position: relative;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: color 0.3s;
+  display: flex;
+  align-items: center;
+}
+
+.navLinks li:hover {
+  color: #00d6c9;
+}
+
+.caret {
+  display: none;
+}
+
+.dropdown .caret {
+  display: inline-block;
+}
+
+.rightSection {
+  display: flex;
+  align-items: center;
+  gap: 1.8rem;
+  position: relative;
+}
+
+.menuIcon {
+  font-size: 2.2rem;
+  cursor: pointer;
+}
+
+.cartContainer {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.cartCircle {
+  background-color: #00d6c9;
+  border-radius: 50%;
+  padding: 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cartIcon {
+  color: white;
+  font-size: 0.9rem;
+}
+
+.cartBadge {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  background-color: red;
+  color: white;
+  border-radius: 50%;
+  width: 18px;
+  height: 18px;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Dropdown styling */
+
+.dropdown {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.dropdownToggle {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 8px 0;
+}
+
+.caret {
+  font-size: 0.7rem;
+  margin-left: 5px;
+  transition: transform 0.3s ease;
+}
+
+.dropdown:hover .caret,
+.dropdownToggle:focus .caret {
+  transform: rotate(180deg);
+}
+
+.dropdownMenu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: white;
+  min-width: 180px;
+  border-radius: 8px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: all 0.3s ease;
+  pointer-events: none;
+}
+
+.dropdown:hover .dropdownMenu,
+.dropdown:focus-within .dropdownMenu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.dropdownMenu li {
+  padding: 10px 15px;
+  white-space: nowrap;
+  transition: background-color 0.2s ease;
+}
+
+.dropdownMenu li:first-child {
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+}
+
+.dropdownMenu li:last-child {
+  border-bottom-left-radius: 8px;
+  border-bottom-right-radius: 8px;
+}
+
+.dropdownMenu li a {
+  color: #333;
+  text-decoration: none;
+  display: block;
+  width: 100%;
+}
+
+.dropdownMenu li:hover {
+  background-color: #f8f8f8;
+}
+
+
+.accountMenu {
+  position: absolute;
+  top: 120%;
+  right: 0;
+  background: white;
+  color: #333;
+  border-radius: 8px;
+  padding: 5px 0;
+  min-width: 160px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: all 0.3s ease;
+  pointer-events: none;
+}
+
+.accountMenuWrapper:hover .accountMenu,
+.accountMenuWrapper:focus-within .accountMenu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.accountMenu li {
+  padding: 10px 16px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.accountMenu li:hover {
+  background-color: #f8f8f8;
+}
